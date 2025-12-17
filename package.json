@@ -1,0 +1,26 @@
+{
+  "name": "library_management_system",
+  "version": "1.0.0",
+  "description": "committing by ansh",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AnubhavGhosh09/Library_Management_System.git"
+  },
+  "author": "Anubhav Ghosh",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AnubhavGhosh09/Library_Management_System/issues"
+  },
+  "homepage": "https://github.com/AnubhavGhosh09/Library_Management_System#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
